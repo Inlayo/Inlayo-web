@@ -1,6 +1,3 @@
-import subprocess
-import sys
-
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse, RedirectResponse
 
@@ -35,7 +32,8 @@ def root():
 html, body {
 margin:0;
 height:100%;
-overflow:hidden;
+overflow-x:hidden;
+overflow-y:auto;
 }
 
 body {
@@ -182,16 +180,108 @@ box-shadow:
 0 0 28px rgba(88,101,242,.6);
 }
 
+.card {
+width:min(92vw, 620px);
+padding:34px 22px 24px;
+background:rgba(15, 18, 35, .58);
+border:1px solid rgba(255,255,255,.14);
+border-radius:28px;
+box-shadow:0 24px 70px rgba(0,0,0,.35);
+}
+
+.profile {
+display:flex;
+flex-direction:column;
+align-items:center;
+margin-bottom:18px;
+}
+
+.avatar {
+display:grid;
+place-items:center;
+width:76px;
+height:76px;
+margin-bottom:14px;
+border:3px solid rgba(255,255,255,.85);
+border-radius:50%;
+background:linear-gradient(135deg,#a78bfa,#7dd3fc);
+color:#fff;
+font-size:30px;
+font-weight:800;
+box-shadow:0 8px 24px rgba(125,211,252,.28);
+}
+
+h1 {
+margin:0;
+font-size:25px;
+font-weight:800;
+letter-spacing:.01em;
+}
+
+.handle {
+margin-top:5px;
+color:rgba(255,255,255,.72);
+font-size:14px;
+}
+
+.bio {
+margin:12px 0 0;
+color:rgba(255,255,255,.86);
+font-size:14px;
+text-align:center;
+}
+
+.links {
+width:100%;
+}
+
+.links a {
+position:relative;
+justify-content:flex-start;
+min-height:54px;
+margin:10px 0;
+padding:14px 52px 14px 18px;
+border:1px solid rgba(255,255,255,.14);
+border-radius:16px;
+background:rgba(255,255,255,.1);
+font-size:15px;
+font-weight:800;
+transition:transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+
+.links a:hover {
+transform:translateY(-2px) scale(1.01);
+background:rgba(255,255,255,.18);
+}
+
+.link-icon {
+display:grid;
+place-items:center;
+width:28px;
+height:28px;
+margin-right:12px;
+border-radius:9px;
+background:rgba(255,255,255,.13);
+font-size:15px;
+}
+
+.link-arrow {
+position:absolute;
+right:18px;
+color:rgba(255,255,255,.58);
+font-size:20px;
+font-weight:400;
+}
+
 .footer{
-margin-top:14px;
+margin-top:18px;
 font-size:13px;
-opacity:.6;
+color:rgba(255,255,255,.5);
 }
 
 @media (max-width:480px){
 
 .card{
-width:75vw;
 padding:28px 20px;
 }
 
@@ -200,8 +290,7 @@ font-size:22px;
 }
 
 a{
-font-size:15px;
-padding:12px;
+font-size:14px;
 }
 
 }
@@ -211,20 +300,26 @@ padding:12px;
 
 <body>
 
-<div class="card">
+<main class="card">
 
-<h1>Inlayo linktree🌳</h1>
+<section class="profile">
+<div class="avatar" aria-hidden="true">I</div>
+<h1>Inlayo</h1>
+<p class="bio">osu! player</p>
+</section>
 
-<a class="osu" href="/osu" target="_blank" rel="noopener">osu!</a>
-<a class="skins" href="/skins" target="_blank" rel="noopener">skins</a>
-<a class="twitter" href="/tw" target="_blank" rel="noopener">twitter</a>
-<a class="twitch" href="/ttv" target="_blank" rel="noopener">twitch</a>
-<a class="youtube" href="/yt" target="_blank" rel="noopener">youtube</a>
-<a class="github" href="/gh" target="_blank" rel="noopener">github</a>
-<a class="mutualify" href="/mutualify" target="_blank" rel="noopener">mutualify</a>
-<a class="Inlayo-osu" href="/Inlayo" target="_blank" rel="noopener">Inlayo-osu</a>
+<nav class="links" aria-label="Inlayo links">
+<a class="osu" href="/osu" target="_blank" rel="noopener"><span class="link-icon">🎵</span>osu! profile<span class="link-arrow">›</span></a>
+<a class="skins" href="/skins" target="_blank" rel="noopener"><span class="link-icon">🎨</span>my skins<span class="link-arrow">›</span></a>
+<a class="twitter" href="/tw" target="_blank" rel="noopener"><span class="link-icon">𝕏</span>twitter / X<span class="link-arrow">›</span></a>
+<a class="twitch" href="/ttv" target="_blank" rel="noopener"><span class="link-icon">▶</span>twitch<span class="link-arrow">›</span></a>
+<a class="youtube" href="/yt" target="_blank" rel="noopener"><span class="link-icon">▶</span>youtube<span class="link-arrow">›</span></a>
+<a class="github" href="/gh" target="_blank" rel="noopener"><span class="link-icon">⌘</span>github<span class="link-arrow">›</span></a>
+<a class="mutualify" href="/mutualify" target="_blank" rel="noopener"><span class="link-icon">✦</span>mutualify<span class="link-arrow">›</span></a>
+<a class="Inlayo-osu" href="/Inlayo" target="_blank" rel="noopener"><span class="link-icon">◎</span>Inlayo-osu<span class="link-arrow">›</span></a>
+</nav>
 
-</div>
+</main>
 
 <div class="footer">
 © 2026 Inlayo
@@ -298,7 +393,7 @@ def redirect_to_mutualify():
 
 
 @app.get("/Inlayo")
-def redirect_to_mutualify():
+def redirect_to_inlayo_osu():
     return RedirectResponse(
         url="https://osu.inlayo.com",
         status_code=302,
