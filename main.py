@@ -316,7 +316,7 @@ font-size:14px;
 <a class="youtube" href="/yt" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=youtube.com&amp;sz=64" alt="">youtube<span class="link-arrow">›</span></a>
 <a class="github" href="/gh" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" alt="">github<span class="link-arrow">›</span></a>
 <a class="mutualify" href="/mutualify" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=mutualify.stanr.info&amp;sz=64" alt="">mutualify<span class="link-arrow">›</span></a>
-<a class="Inlayo's osu! private server" href="/Inlayo" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=osu.inlayo.com&amp;sz=64" alt="">Inlayo-osu<span class="link-arrow">›</span></a>
+<a class="Inlayo-osu" href="/Inlayo" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=osu.inlayo.com&amp;sz=64" alt="">Inlayo's osu! private server<span class="link-arrow">›</span></a>
 </nav>
 
 </main>
