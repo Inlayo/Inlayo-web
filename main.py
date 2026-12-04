@@ -197,24 +197,21 @@ margin-bottom:18px;
 }
 
 .avatar {
-display:grid;
-place-items:center;
+display:block;
 width:76px;
 height:76px;
 margin-bottom:14px;
 border:3px solid rgba(255,255,255,.85);
 border-radius:50%;
+object-fit:cover;
 background:linear-gradient(135deg,#a78bfa,#7dd3fc);
-color:#fff;
-font-size:30px;
-font-weight:800;
 box-shadow:0 8px 24px rgba(125,211,252,.28);
 }
 
 h1 {
 margin:0;
 font-size:25px;
-font-weight:800;
+font-weight:400;
 letter-spacing:.01em;
 }
 
@@ -245,7 +242,7 @@ border:1px solid rgba(255,255,255,.14);
 border-radius:16px;
 background:rgba(255,255,255,.1);
 font-size:15px;
-font-weight:800;
+font-weight:400;
 transition:transform .2s ease, background .2s ease, box-shadow .2s ease;
 }
 
@@ -260,8 +257,11 @@ place-items:center;
 width:28px;
 height:28px;
 margin-right:12px;
+padding:5px;
+box-sizing:border-box;
 border-radius:9px;
 background:rgba(255,255,255,.13);
+object-fit:contain;
 font-size:15px;
 }
 
@@ -303,26 +303,26 @@ font-size:14px;
 <main class="card">
 
 <section class="profile">
-<div class="avatar" aria-hidden="true">I</div>
+<img class="avatar" src="https://a.inlayo.com/3" alt="Inlayo profile image">
 <h1>Inlayo</h1>
 <p class="bio">osu! player</p>
 </section>
 
 <nav class="links" aria-label="Inlayo links">
-<a class="osu" href="/osu" target="_blank" rel="noopener"><span class="link-icon">🎵</span>osu! profile<span class="link-arrow">›</span></a>
-<a class="skins" href="/skins" target="_blank" rel="noopener"><span class="link-icon">🎨</span>my skins<span class="link-arrow">›</span></a>
-<a class="twitter" href="/tw" target="_blank" rel="noopener"><span class="link-icon">𝕏</span>twitter / X<span class="link-arrow">›</span></a>
-<a class="twitch" href="/ttv" target="_blank" rel="noopener"><span class="link-icon">▶</span>twitch<span class="link-arrow">›</span></a>
-<a class="youtube" href="/yt" target="_blank" rel="noopener"><span class="link-icon">▶</span>youtube<span class="link-arrow">›</span></a>
-<a class="github" href="/gh" target="_blank" rel="noopener"><span class="link-icon">⌘</span>github<span class="link-arrow">›</span></a>
-<a class="mutualify" href="/mutualify" target="_blank" rel="noopener"><span class="link-icon">✦</span>mutualify<span class="link-arrow">›</span></a>
-<a class="Inlayo-osu" href="/Inlayo" target="_blank" rel="noopener"><span class="link-icon">◎</span>Inlayo-osu<span class="link-arrow">›</span></a>
+<a class="osu" href="/osu" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=osu.ppy.sh&amp;sz=64" alt="">osu! profile<span class="link-arrow">›</span></a>
+<a class="skins" href="/skins" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" alt="">my skins<span class="link-arrow">›</span></a>
+<a class="twitter" href="/tw" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=twitter.com&amp;sz=64" alt="">twitter / X<span class="link-arrow">›</span></a>
+<a class="twitch" href="/ttv" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=twitch.tv&amp;sz=64" alt="">twitch<span class="link-arrow">›</span></a>
+<a class="youtube" href="/yt" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=youtube.com&amp;sz=64" alt="">youtube<span class="link-arrow">›</span></a>
+<a class="github" href="/gh" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" alt="">github<span class="link-arrow">›</span></a>
+<a class="mutualify" href="/mutualify" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=mutualify.stanr.info&amp;sz=64" alt="">mutualify<span class="link-arrow">›</span></a>
+<a class="Inlayo-osu" href="/Inlayo" target="_blank" rel="noopener"><img class="link-icon" src="https://www.google.com/s2/favicons?domain=osu.inlayo.com&amp;sz=64" alt="">Inlayo-osu<span class="link-arrow">›</span></a>
 </nav>
 
 </main>
 
 <div class="footer">
-© 2026 Inlayo
+© 2025~2026 Inlayo
 </div>
 
 </body>
